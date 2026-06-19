@@ -10,6 +10,10 @@ Try Link2QR here:
 
 https://link2qr-chi.vercel.app/
 
+Repository:
+
+https://github.com/dimonhmel28-a11y/link2qr
+
 ## Features
 
 - Generate QR codes for URLs, email, phone numbers, SMS, and Wi-Fi.
@@ -24,16 +28,29 @@ https://link2qr-chi.vercel.app/
 
 ## Screenshots
 
-Screenshots are stored in [`docs/screenshots`](docs/screenshots).
+### Homepage
 
-Image links will be added here after the selected screenshot files are committed:
+![Homepage](docs/screenshots/homepage.png)
 
-- `homepage.png` - main interface overview
-- `url-qr.png` - URL QR generation example
-- `wifi-qr.png` - Wi-Fi QR generation example
-- `customization.png` - QR customization example
-- `light-theme.png` - light theme example
-- `mobile-view.png` - responsive mobile layout
+### URL QR Generation
+
+![URL QR Generation](docs/screenshots/url-qr.png)
+
+### Wi-Fi QR Generation
+
+![Wi-Fi QR Generation](docs/screenshots/wifi-qr.png)
+
+### Customization
+
+![Customization](docs/screenshots/customization.png)
+
+### Light Theme
+
+![Light Theme](docs/screenshots/light-theme.png)
+
+### Mobile View
+
+![Mobile View](docs/screenshots/mobile-view.png)
 
 ## Installation
 
