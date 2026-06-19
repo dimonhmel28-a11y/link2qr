@@ -1,9 +1,24 @@
 {
   "name": "link2qr",
   "version": "1.0.0",
+  "description": "A privacy-friendly QR code generator for links, email, phone, SMS, and Wi-Fi.",
   "private": true,
+  "license": "MIT",
+  "keywords": [
+    "qr-code",
+    "nextjs",
+    "typescript",
+    "tailwindcss",
+    "accessibility",
+    "open-source"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/link2qr.git"
+  },
   "scripts": {
     "dev": "next dev",
+    "typecheck": "tsc --noEmit",
     "build": "next build",
     "start": "next start"
   },

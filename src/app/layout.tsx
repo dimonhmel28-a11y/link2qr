@@ -3,8 +3,46 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Link2QR - генератор QR-кодов",
-  description: "Создавайте и скачивайте QR-коды для ссылок, email, телефона, SMS и Wi-Fi.",
+  metadataBase: new URL("https://link2qr.example.com"),
+  title: {
+    default: "Link2QR - Privacy-Friendly QR Code Generator",
+    template: "%s | Link2QR",
+  },
+  description:
+    "Create and download customizable QR codes for links, email, phone, SMS, and Wi-Fi directly in your browser.",
+  applicationName: "Link2QR",
+  keywords: ["QR code generator", "Next.js", "TypeScript", "Tailwind CSS", "privacy-friendly QR"],
+  authors: [{ name: "Link2QR contributors" }],
+  creator: "Link2QR contributors",
+  publisher: "Link2QR contributors",
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://link2qr.example.com",
+    title: "Link2QR - Privacy-Friendly QR Code Generator",
+    description:
+      "Create downloadable QR codes for links, email, phone, SMS, and Wi-Fi with custom colors, sizes, and logos.",
+    siteName: "Link2QR",
+    images: [
+      {
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "Link2QR QR code generator interface",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Link2QR - Privacy-Friendly QR Code Generator",
+    description:
+      "Create downloadable QR codes for links, email, phone, SMS, and Wi-Fi directly in your browser.",
+    images: ["/og-image.svg"],
+  },
 };
 
 interface RootLayoutProps {
@@ -32,7 +70,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="ru" suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} aria-hidden="true" />
       </head>
       <body>{children}</body>
     </html>

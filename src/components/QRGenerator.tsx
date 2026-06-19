@@ -211,13 +211,18 @@ export function QRGenerator() {
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="grid gap-6">
-          <section className="rounded-3xl border border-slate-200 bg-white/85 p-5 shadow-soft backdrop-blur sm:p-6 dark:border-white/10 dark:bg-white/[0.06]">
+          <section
+            aria-labelledby="main-heading"
+            className="rounded-3xl border border-slate-200 bg-white/85 p-5 shadow-soft backdrop-blur sm:p-6 dark:border-white/10 dark:bg-white/[0.06]"
+          >
             <div className="mb-5 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
               <div>
                 <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-600 dark:text-cyan-300">
                   Generator
                 </p>
-                <h1 className="mt-2 text-3xl font-bold text-slate-950 sm:text-5xl dark:text-white">Link2QR</h1>
+                <h1 className="mt-2 text-3xl font-bold text-slate-950 sm:text-5xl dark:text-white" id="main-heading">
+                  Link2QR
+                </h1>
                 <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base dark:text-slate-300">
                   Создавайте QR-коды для ссылок, контактов, сообщений и Wi-Fi с настройками цвета,
                   размера, коррекции ошибок и логотипом.
@@ -242,6 +247,7 @@ export function QRGenerator() {
 
             <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               <button
+                aria-label="Очистить все поля формы"
                 className="app-button border border-slate-200 bg-white text-slate-800 hover:bg-slate-100 dark:border-white/10 dark:bg-white/5 dark:text-slate-100 dark:hover:bg-white/10"
                 onClick={clearForm}
                 type="button"
@@ -249,6 +255,7 @@ export function QRGenerator() {
                 Очистить
               </button>
               <button
+                aria-label="Скопировать текущее значение QR-кода"
                 className="app-button border border-slate-200 bg-white text-slate-800 hover:bg-slate-100 dark:border-white/10 dark:bg-white/5 dark:text-slate-100 dark:hover:bg-white/10"
                 onClick={handleCopy}
                 type="button"

@@ -3,8 +3,11 @@
 import type { DownloadButtonProps } from "@/types";
 
 export function DownloadButton({ format, disabled, onDownload }: DownloadButtonProps) {
+  const label = `Скачать QR-код в формате ${format.toUpperCase()}`;
+
   return (
     <button
+      aria-label={label}
       className={`app-button w-full ${
         format === "png"
           ? "bg-cyan-500 text-white shadow-lg shadow-cyan-500/20 hover:bg-cyan-600 dark:bg-cyan-400 dark:text-slate-950 dark:hover:bg-cyan-300"
@@ -12,6 +15,7 @@ export function DownloadButton({ format, disabled, onDownload }: DownloadButtonP
       }`}
       disabled={disabled}
       onClick={onDownload}
+      title={label}
       type="button"
     >
       Скачать {format.toUpperCase()}
