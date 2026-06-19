@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://link2qr.example.com"),
+  metadataBase: new URL("https://link2qr-chi.vercel.app"),
   title: {
     default: "Link2QR - Privacy-Friendly QR Code Generator",
     template: "%s | Link2QR",
@@ -20,9 +20,12 @@ export const metadata: Metadata = {
     shortcut: "/favicon.svg",
     apple: "/favicon.svg",
   },
+  alternates: {
+    canonical: "https://link2qr-chi.vercel.app",
+  },
   openGraph: {
     type: "website",
-    url: "https://link2qr.example.com",
+    url: "https://link2qr-chi.vercel.app",
     title: "Link2QR - Privacy-Friendly QR Code Generator",
     description:
       "Create downloadable QR codes for links, email, phone, SMS, and Wi-Fi with custom colors, sizes, and logos.",

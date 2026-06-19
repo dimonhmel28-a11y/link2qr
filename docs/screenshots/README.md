@@ -1,10 +1,12 @@
 # Screenshots
 
-Add the following screenshot files to this directory before publishing or submitting the project:
+This directory contains screenshots used in the main README.
 
-- `homepage.png`
-- `dark-theme.png`
-- `wifi-qr.png`
-- `mobile-view.png`
+Files:
 
-These images should show the current UI, including desktop and mobile states.
+- `homepage.png` - main interface overview
+- `url-qr.png` - URL QR generation example
+- `wifi-qr.png` - Wi-Fi QR generation example
+- `customization.png` - QR customization example
+- `light-theme.png` - light theme example
+- `mobile-view.png` - responsive mobile layout

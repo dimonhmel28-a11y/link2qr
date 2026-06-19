@@ -1,48 +1,46 @@
 # Link2QR
 
-Link2QR is a privacy-friendly QR code generator built with Next.js, TypeScript, and Tailwind CSS. It helps users create QR codes for links, email, phone numbers, SMS messages, and Wi-Fi credentials directly in the browser.
+Link2QR is a privacy-friendly QR code generator built with Next.js, TypeScript, and Tailwind CSS. It helps users create downloadable QR codes for links, email, phone numbers, SMS messages, and Wi-Fi credentials directly in the browser.
 
-The project focuses on a fast, accessible, client-side experience with no server-side storage. QR history and theme preferences stay on the user's device through local storage.
+The project is designed around a fast, accessible, client-side workflow. Generated QR content is not sent to a backend, and user preferences such as theme and recent QR history stay in local browser storage.
 
 ## Live Demo
 
-Live demo URL: _Coming soon_
+Try Link2QR here:
 
-If you deploy this project, add the production URL here, for example:
-
-```text
-https://link2qr.example.com
-```
+https://link2qr-chi.vercel.app/
 
 ## Features
 
 - Generate QR codes for URLs, email, phone numbers, SMS, and Wi-Fi.
 - Download QR codes as PNG or SVG.
-- Customize foreground color, background color, size, and error correction level.
+- Customize foreground color, background color, QR size, and error correction level.
 - Add a logo to the center of the QR code.
 - Switch between light and dark themes.
-- Keep recent QR codes in local browser history.
-- Copy generated QR values to the clipboard.
-- Responsive layout for desktop and mobile.
-- Client-side generation for stronger privacy.
+- Save recent QR entries locally in the browser.
+- Copy generated QR payloads to the clipboard.
+- Use a responsive interface across desktop and mobile screens.
+- Keep QR generation private by default through client-side rendering.
 
 ## Screenshots
 
-Screenshots should be placed in [`docs/screenshots`](docs/screenshots).
+Screenshots are stored in [`docs/screenshots`](docs/screenshots).
 
-Planned screenshots:
+Image links will be added here after the selected screenshot files are committed:
 
-- `homepage.png`
-- `dark-theme.png`
-- `wifi-qr.png`
-- `mobile-view.png`
+- `homepage.png` - main interface overview
+- `url-qr.png` - URL QR generation example
+- `wifi-qr.png` - Wi-Fi QR generation example
+- `customization.png` - QR customization example
+- `light-theme.png` - light theme example
+- `mobile-view.png` - responsive mobile layout
 
 ## Installation
 
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/link2qr.git
+git clone https://github.com/dimonhmel28-a11y/link2qr.git
 cd link2qr
 npm install
 ```
@@ -75,10 +73,12 @@ Start the production server after building:
 npm run start
 ```
 
-Run a TypeScript check:
+## TypeScript Check
+
+Run a strict TypeScript check:
 
 ```bash
-npx tsc --noEmit
+npm run typecheck
 ```
 
 ## Tech Stack
@@ -94,7 +94,7 @@ npx tsc --noEmit
 
 See the full roadmap in [`docs/roadmap.md`](docs/roadmap.md).
 
-Upcoming areas include dynamic QR codes, analytics, accounts, QR templates, PDF export, accessibility improvements, mobile improvements, and multi-language support.
+Planned areas include dynamic QR codes, analytics, accounts, QR templates, PDF export, accessibility improvements, mobile improvements, and multi-language support.
 
 ## Contributing
 

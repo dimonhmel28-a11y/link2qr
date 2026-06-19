@@ -18,7 +18,7 @@ What user problem does this solve?
 
 Describe the behavior, UI, or workflow you have in mind.
 
-## Alternatives Considered
+## Alternatives
 
 List any alternatives or workarounds you considered.
 

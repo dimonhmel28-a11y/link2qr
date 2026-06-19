@@ -15,7 +15,7 @@ Describe the bug clearly and concisely.
 1. Go to `...`
 2. Click `...`
 3. Enter `...`
-4. See error
+4. See the issue
 
 ## Expected Behavior
 
@@ -27,14 +27,15 @@ What happened instead?
 
 ## Screenshots
 
-Add screenshots or screen recordings if helpful.
+Add screenshots or screen recordings if they help explain the issue.
 
-## Environment
+## Browser / Device
 
 - OS:
 - Browser:
+- Browser version:
 - Device:
-- Link2QR version or commit:
+- Screen size:
 
 ## Additional Context
 

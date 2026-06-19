@@ -5,7 +5,7 @@ Thank you for your interest in improving Link2QR. This project aims to be welcom
 ## How to Clone
 
 ```bash
-git clone https://github.com/your-username/link2qr.git
+git clone https://github.com/dimonhmel28-a11y/link2qr.git
 cd link2qr
 ```
 
@@ -47,6 +47,6 @@ Open `http://localhost:3000` in your browser.
 Recommended checks:
 
 ```bash
-npx tsc --noEmit
+npm run typecheck
 npm run build
 ```

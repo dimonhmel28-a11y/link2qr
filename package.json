@@ -14,7 +14,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/link2qr.git"
+    "url": "https://github.com/dimonhmel28-a11y/link2qr.git"
+  },
+  "homepage": "https://link2qr-chi.vercel.app/",
+  "bugs": {
+    "url": "https://github.com/dimonhmel28-a11y/link2qr/issues"
   },
   "scripts": {
     "dev": "next dev",
